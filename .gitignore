@@ -13,6 +13,7 @@ __pycache__/
 # Local scratch
 *.log
 tmp/
+node_modules/
 
 # --- Secrets: never commit (added by projects audit 2026-11-28) ---
 .env
