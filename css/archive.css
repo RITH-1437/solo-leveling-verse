@@ -209,7 +209,7 @@
 }
 .national-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
   gap: 10px;
 }
 .nat-card {
@@ -316,10 +316,13 @@
   transition: background 0.15s;
   animation: rise 0.35s both;
 }
-.htable tbody tr:hover,
+.htable tbody tr:hover {
+  background: rgba(79, 141, 255, 0.08);
+}
 .htable tbody tr:focus-visible {
   background: rgba(79, 141, 255, 0.08);
-  outline: none;
+  outline: 2px solid var(--cyan);
+  outline-offset: -2px;
 }
 .htable .who {
   display: flex;
@@ -350,7 +353,7 @@
 
 .guilds {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: 14px;
 }
 .guild {

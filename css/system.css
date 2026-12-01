@@ -16,7 +16,7 @@
   --line-strong: rgba(130, 175, 255, 0.5);
   --text: #e7ecff;
   --text-soft: #a9b3d6;
-  --text-faint: #6c769c;
+  --text-faint: #828db5;
   --blue: #4f8dff;
   --cyan: #5ec8ff;
   --violet: #8b5cf6;
@@ -1342,7 +1342,7 @@ h3 {
 }
 .ability-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
   gap: 8px;
 }
 .ability {
@@ -1513,6 +1513,9 @@ button.ability:hover {
 }
 
 @media (max-width: 860px) {
+  body {
+    background-attachment: scroll;
+  }
   .viewer {
     inset: 0;
     width: 100%;
@@ -1848,6 +1851,16 @@ button.ability:hover {
     opacity: 1;
     transform: none;
   }
+}
+
+@media (max-width: 640px) {
+  .pager button { min-width: 44px; height: 44px; }
+  .chip { min-height: 40px; }
+  .tab { min-height: 44px; }
+}
+@media (forced-colors: active) {
+  .btn, .chip, .badge, .card, .sys, .input, .select { border: 1px solid CanvasText; }
+  .chip[aria-pressed="true"], .chip.active, .pager button[aria-current="page"] { outline: 2px solid Highlight; }
 }
 
 /* Back-to-hub button in the header (label hides on narrow screens) */

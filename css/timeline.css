@@ -196,7 +196,8 @@
   transition: opacity 0.2s;
 }
 .tl-card:hover .tl-link,
-.tl-link:focus {
+.tl-link:focus,
+.tl-link:focus-visible {
   opacity: 1;
 }
 .tl-event.sealed .tl-card {
@@ -242,7 +243,8 @@
     grid-template-columns: auto auto;
     border-left: 0;
     border: 1px solid var(--line);
-    padding: 6px 10px;
+    padding: 8px 12px;
+    min-height: 40px;
   }
   .arc-list .arc-dot,
   .arc-list .arc-short {
