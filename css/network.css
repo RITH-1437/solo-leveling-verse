@@ -45,7 +45,7 @@
 .flow.hot .fl.on { opacity: 1; stroke-width: 3; }
 .flow-col { position: relative; z-index: 1; display: grid; gap: 14px; align-content: center; min-width: 0; }
 .flow-centre { position: relative; z-index: 1; }
-.fc { padding: 16px; text-align: center; background: var(--panel-solid); }
+.fc { padding: 16px; text-align: center; background: linear-gradient(180deg, color-mix(in srgb, var(--c, var(--cyan)) 6%, var(--panel-solid)), var(--panel-solid)); box-shadow: inset 0 1px 0 rgba(130, 175, 255, 0.1), 0 16px 40px -14px rgba(0, 0, 0, 0.85); }
 .fc-art { position: relative; width: 112px; aspect-ratio: 3 / 4; margin: 0 auto 12px; border: 1px solid var(--line); overflow: hidden; }
 .fc-art .art { position: absolute; inset: 0; }
 .fc-type { margin: 0 0 4px; font: 700 11px var(--display); letter-spacing: 2px; text-transform: uppercase; color: var(--cyan); }
@@ -54,7 +54,7 @@
 .fc-count { margin: 0 0 12px; font-size: 13px; color: var(--text-soft); }
 .fc-count b { font-size: 18px; color: var(--text); }
 .fc-hidden { color: var(--danger); }
-.fg { padding: 10px 12px 8px; background: var(--panel-solid); }
+.fg { padding: 10px 12px 8px; background: linear-gradient(180deg, color-mix(in srgb, var(--c, var(--cyan)) 5%, var(--panel-solid)), var(--panel-solid)); box-shadow: inset 0 1px 0 rgba(130, 175, 255, 0.08), 0 12px 30px -14px rgba(0, 0, 0, 0.8); }
 .fg h3 { display: flex; align-items: center; gap: 8px; margin: 2px 2px 6px; font: 700 12px/1.2 var(--display); letter-spacing: 1.6px; text-transform: uppercase; color: var(--c); }
 .fg h3 span { margin-left: auto; color: var(--text-faint); }
 .fr { display: flex; align-items: center; gap: 6px; border-top: 1px solid var(--line); transition: opacity .2s, background .2s; }
