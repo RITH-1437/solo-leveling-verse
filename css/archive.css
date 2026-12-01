@@ -56,11 +56,11 @@
   text-shadow: 0 0 12px rgba(94, 200, 255, 0.6);
 }
 .tab .count {
-  padding: 2px 6px;
-  border: 1px solid var(--line);
-  border-radius: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
   font-size: 11px;
-  color: var(--text-soft);
+  color: var(--text-faint);
 }
 .tab .count i {
   font-style: normal;
@@ -162,7 +162,6 @@
   width: 100%;
   padding: 10px 18px;
   border: 0;
-  border-left: 2px solid transparent;
   background: none;
   text-align: left;
   transition: background 0.2s;
@@ -170,7 +169,6 @@
 .tier:hover,
 .tier[aria-pressed="true"] {
   background: rgba(79, 141, 255, 0.08);
-  border-left-color: var(--c);
 }
 .tier-bar {
   position: relative;
@@ -361,9 +359,6 @@
   flex-direction: column;
   gap: 10px;
   padding: 16px 18px 18px;
-}
-.guild::before {
-  border-color: var(--c);
 }
 .guild h3 {
   font-size: 22px;

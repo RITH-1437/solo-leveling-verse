@@ -28,7 +28,7 @@
   color: var(--text-soft);
   font: 600 14.5px/1.2 var(--display);
   letter-spacing: 0.3px;
-  border-left: 2px solid transparent;
+  border: 0;
   transition: all 0.2s;
 }
 .arc-list a:hover {
@@ -36,8 +36,7 @@
   background: rgba(79, 141, 255, 0.06);
 }
 .arc-list a.active {
-  color: #fff;
-  border-left-color: var(--cyan);
+  color: var(--cyan);
   background: rgba(94, 200, 255, 0.08);
 }
 .arc-dot {
@@ -74,8 +73,10 @@
   opacity: 0.45;
 }
 .chip[aria-pressed="true"] {
-  border-color: var(--kc);
-  color: #fff;
+  border: 0;
+  color: var(--kc, #fff);
+  text-decoration: underline;
+  text-underline-offset: 5px;
 }
 
 .tl-main {
@@ -115,13 +116,14 @@
   scroll-margin-top: calc(var(--nav-h) + 20px);
 }
 .tl-arc span:first-child {
-  padding: 8px 18px;
-  border: 1px solid var(--line-strong);
-  background: var(--void);
+  padding: 0;
+  border: 0;
+  background: none;
   font-size: 20px;
   text-transform: uppercase;
   letter-spacing: 2px;
-  box-shadow: var(--glow-blue);
+  color: var(--cyan);
+  text-shadow: var(--glow-blue);
 }
 .tl-arc:first-child {
   margin-top: 0;
@@ -241,9 +243,8 @@
   }
   .arc-list a {
     grid-template-columns: auto auto;
-    border-left: 0;
-    border: 1px solid var(--line);
-    padding: 8px 12px;
+    border: 0;
+    padding: 8px 10px;
     min-height: 40px;
   }
   .arc-list .arc-dot,
